@@ -1,5 +1,3 @@
-Welcome to the vcell wiki!
-
 vcell architecture is evolving.  Here are some of our goals.
 
 - VCell RESTful API (module vcell-api) should completely replace our RMI service for all client-server communication (coarse-grained, versioned API).
